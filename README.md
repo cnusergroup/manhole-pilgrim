@@ -2,8 +2,7 @@
 
 **Japan hid its sewers underground, then printed them as trading cards. This map shows where to collect all 1,313 of them.**
 
-🗺️ **Live map:** https://main.d1y4wxk0wltj16.amplifyapp.com
-🎬 **Demo video (< 3 min):** _add YouTube link here_
+> **Archived (December 2026).** This project was built for the AWS Builder Center "Map It" weekend challenge (October 30 – November 2, 2026). The challenge and its judging are over, and the hosted demo and all of its AWS resources have been taken down, so the original live map URL no longer works. The code, data pipeline and deployment guide below still work: follow [Deploy your own copy](#deploy-your-own-copy) to run it in your own AWS account.
 
 ![Overview: 1,313 manhole cards across Japan, newest series glowing](docs/overview.png)
 
